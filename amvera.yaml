@@ -1,0 +1,10 @@
+meta:
+  environment: python
+  toolchain:
+    name: pip
+    version: 3.11
+
+run:
+  command: python main_mature.py
+  containerPort: 80
+  persistenceMount: /data
